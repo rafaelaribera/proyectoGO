@@ -1,0 +1,32 @@
+{{define "layout"}}
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{.Title}} · Go Frontend</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+<main class="container">
+    <div>
+        {{ block "content1" . }}
+        {{ end }}
+    </div>
+
+    <div>
+        {{ block "content2" . }}
+        {{ end }}
+    </div>
+    <div>
+        {{ block "content3" . }}
+        {{ end }}
+    </div>
+
+
+
+</main>
+<script>window.API_BASE="{{.APIBase}}";</script>
+<script src="/static/app.js"></script>
+</body>
+</html>
+{{end}}

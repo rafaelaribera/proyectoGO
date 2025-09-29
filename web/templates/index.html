@@ -1,0 +1,11 @@
+{{template "layout" .}}
+{{define "content1"}}
+<h1>Frontend en Go (SSR) + JS</h1>
+<p>Este front-end está servido por Go (chi + html/template). El JS consulta tu API en <code>window.API_BASE</code>.</p>
+
+<section class="card">
+    <h2>Prueba rápida de API</h2>
+    <button id="btn-health">GET /health</button>
+    <pre id="health-out"></pre>
+</section>
+{{end}}

@@ -1,0 +1,21 @@
+{{template "layout" .}}
+{{define "content2"}}
+<h1>Movimientos de Stock</h1>
+<section class="card">
+    <h2>Registrar Movimiento</h2>
+    <form id="form-movement">
+        <div><label>Producto ID <input name="product_id" required /></label></div>
+        <div>
+            <label>Tipo
+                <select name="type" required>
+                    <option value="IN">IN</option>
+                    <option value="OUT">OUT</option>
+                </select>
+            </label>
+        </div>
+        <div><label>Cantidad <input name="qty" type="number" min="1" step="1" required /></label></div>
+        <button type="submit">Registrar</button>
+    </form>
+    <pre id="movement-out"></pre>
+</section>
+{{end}}
